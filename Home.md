@@ -9,6 +9,10 @@
   - Database should be small in size
   - Fast
 
+## 24-bit register support
+- i2c sensors have 24-bit registers
+- Maybe support any 8-multiple (<= 64) register size on i2c
+
 ## Size and endianness per register support to rwmem
 - Probably trivial?
 
