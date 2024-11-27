@@ -19,6 +19,9 @@
 ## Size and endianness per register support to pyrwmem
 - Probably trivial?
 
+## Present register ranges
+- It would be nice to be able to have register ranges, i.e. the same register repeated
+
 ## Documentation
 - rwmem command's docs could be improved, mainly on how it resolves the registers
 - pyrwmem API should be documented
